@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|c:\\users\\wchs_user\\source\\repos\\calculator\\calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|solutionrelative:calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|c:\\users\\wchs_user\\source\\repos\\calculator\\calculator\\scientific.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|solutionrelative:calculator\\scientific.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\calculator\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|solutionrelative:calculator\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44B1243C-6D35-4671-BBB3-3186000EECE1}|Calculator\\Calculator.csproj|solutionrelative:calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\Form1.cs",
+              "RelativeDocumentMoniker": "Calculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\Form1.cs*",
+              "RelativeToolTip": "Calculator\\Form1.cs*",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:39:44.867Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\Class1.cs",
+              "RelativeDocumentMoniker": "Calculator\\Class1.cs",
+              "ToolTip": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\Class1.cs*",
+              "RelativeToolTip": "Calculator\\Class1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:25:11.308Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "scientific.cs",
+              "DocumentMoniker": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\scientific.cs",
+              "RelativeDocumentMoniker": "Calculator\\scientific.cs",
+              "ToolTip": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\scientific.cs*",
+              "RelativeToolTip": "Calculator\\scientific.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:44:48.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\Form1.cs",
+              "RelativeDocumentMoniker": "Calculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\WCHS_USER\\source\\repos\\Calculator\\Calculator\\Form1.cs [Design]*",
+              "RelativeToolTip": "Calculator\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:37:01.836Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
